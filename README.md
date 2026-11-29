@@ -44,6 +44,9 @@ Built on work by others: [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE), 
 Analysis and tools were written with an AI coding assistant (Claude Code), on instructions and camera tests by the owner; the mistakes it made are listed in FINDINGS.md.
 Not affiliated with Sony.
 
+## License
+[MIT](LICENSE) for the scripts and texts of this repository. It grants no rights on Sony's firmware or on the projects credited above, which keep their own licenses.
+
 ## Résumé en français
 Essai de vidéo 3:2 plein capteur sur Sony a6000, uniquement en RAM. **C2 + A1 marche** (clip 3:2 filmé, mais plus doux : 800 lignes).
 **L'essai B (plus net) a figé la visée deux fois**, même avec 8 lignes de plus ; cause non prouvée. Détails : FINDINGS.md (anglais), `docs/fr/` (français).
