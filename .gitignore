@@ -1,0 +1,17 @@
+# Never commit any of these: Sony firmware, decompiled code, memory/settings dumps, video
+firmware/
+refs/
+dumps/
+tools/dec/
+tools/ghidra/
+tools/gproj/
+Tests videos/
+*.bin
+*.dat
+*.dmg
+*.exe
+*.pkl
+*.mp4
+*.MP4
+.venv/
+__pycache__/
